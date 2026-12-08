@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+
+# IDE (IntelliJ / Android Studio)
+.idea/
+*.iml
+/shelf/
+/httpRequests/
+/dataSources/
+/dataSources.local.xml
+
+# Android
+/local.properties
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# 构建产物（APK / AAB / profile）
+app/release/
+*.apk
+*.aab
+
+# 系统
+.DS_Store

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">简易记账本</string>
+    <string name="add_record">添加记录</string>
+    <string name="statistics">统计分析</string>
+    <string name="expense">支出</string>
+    <string name="income">收入</string>
+    <string name="category">分类</string>
+    <string name="record_time">记录时间</string>
+    <string name="select_time">选择时间</string>
+    <string name="hint_amount">请输入金额</string>
+    <string name="hint_note">备注（选填）</string>
+    <string name="save">保存</string>
+    <string name="save_success">保存成功</string>
+    <string name="empty_records">暂无记录，点击 + 添加</string>
+    <string name="expense_by_category">支出分类统计</string>
+    <string name="income_by_category">收入分类统计</string>
+    <string name="no_data">暂无数据</string>
+    <string name="error_amount_empty">请输入金额</string>
+    <string name="error_amount_invalid">请输入有效金额</string>
+    <string name="delete_confirm">确认删除</string>
+    <string name="delete_message">确定要删除这条记录吗？</string>
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <!-- 新增 -->
+    <string name="select_month">月份</string>
+    <string name="view_trend">趋势图</string>
+    <string name="month_trend">月度收支趋势</string>
+    <string name="income_expense_trend">收入 vs 支出趋势</string>
+    <string name="balance_trend">月度结余趋势</string>
+    <string name="summary_title">累计汇总</string>
+    <string name="no_data_trend">暂无数据，请先添加账单记录</string>
+    <string name="calendar_view">日历视图</string>
+</resources>
